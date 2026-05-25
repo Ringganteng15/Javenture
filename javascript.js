@@ -1,0 +1,37 @@
+const navbar =
+document.querySelector(".navbar")
+window.addEventListener(
+"scroll",
+()=>{
+if(window.scrollY>50){
+navbar.style.background=
+"rgba(13,17,23,.95)"
+}
+else{
+navbar.style.background=
+"rgba(13,17,23,.6)"
+}
+}
+)
+document
+.querySelectorAll(
+".destination-card"
+)
+.forEach(
+(card)=>{
+card.addEventListener(
+"mouseenter",
+()=>{
+card.style.transform=
+"translateY(-10px) scale(1.02)"
+}
+)
+card.addEventListener(
+"mouseleave",
+()=>{
+card.style.transform=
+"translateY(0)"
+}
+)
+}
+)

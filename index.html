@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>JAVENTURE</title>
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link
+href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@700&display=swap"
+rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+    <a class="navbar-brand">
+JAVENTURE
+</a>
+    <button
+    class="navbar-toggler"
+    type="button"
+    data-bs-toggle="collapse"
+data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div
+class="collapse navbar-collapse justify-content-end"
+id="menu">
+    <ul class="navbar-nav gap-lg-4">
+    <li><a class="nav-link" href="#home">Home</a></li>
+    <li><a class="nav-link" href="#destinations">Destinations</a></li>
+    <li><a class="nav-link" href="#gallery">Gallery</a></li>
+    <li><a class="nav-link" href="#booking">Booking</a></li>
+    <li><a class="nav-link" href="#contact">Contact</a></li>
+    <li>
+<a
+href="#booking"
+class="btn-register">
+Start Journey
+</a>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<header
+id="home"
+class="hero">
+    <div class="container">
+    <div class="row align-items-center gy-5">
+    <div class="col-lg-6">
+    <div class="hero-label">
+        Explore. Climb. Remember.
+</div>
+<h1>
+        Jelajahi gunung.
+        Ciptakan cerita.
+</h1>
+<p>
+        “Temukan ketenangan alam dan tantangan baru di setiap pendakian.”
+</p>
+<div class="hero-buttons">
+<a href="#destinations">
+        Explore
+</a>
+<a href="#booking">
+        Book Now
+</a>
+</div>
+</div>
+    <div class="col-lg-6">
+    <div class="hero-image">
+<img
+    src="Img/aku.jpeg">
+</div>
+</div>
+</div>
+</div>
+</header>
+<section id="destinations">
+<div class="container">
+    <h2 class="section-title">
+        4 Popular Mountains on Java
+</h2>
+    <div class="row g-4">
+    <div class="col-lg-6">
+<div
+class="destination-card"
+style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1500')">
+<div class="overlay">
+        <h3>Gunung Bromo</h3>
+        <p>Gunung Bromo adalah gunung berapi aktif di Jawa Timur dengan ketinggian 2329 mdpl yang terkenal dengan kawahnya, Laut Pasir yang luas, dan pemandangan matahari terbit yang indah. Gunung ini juga berada di kawasan Taman Nasional Bromo Tengger Semeru</p>
+</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div
+class="destination-card"
+style="background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1500')">
+    <div class="overlay">
+    <h3>Gunung Semeru</h3>
+    <p>Gunung Semeru adalah gunung berapi aktif tertinggi di Jawa Timur dengan ketinggian 3676 mdpl. Gunung ini terkenal dengan puncaknya yang disebut Mahameru serta aktivitas erupsi yang masih sering terjadi. Jalur pendakiannya menantang dengan pemandangan alam pegunungan yang luas dan beragam.</p>
+</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div
+class="destination-card"
+style="background-image:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1500')">
+<div class="overlay">
+    <h3>Gunung Merbabu</h3>
+    <p>Gunung berapi tidak aktif yang populer untuk pendakian di Jawa Tengah  dengan ketinggian 3145 mdpl. Merbabu terkenal dengan padang savana (sabana) luas, pemandangan puncak yang indah, serta jalur pendakian yang cukup menantang.</p>
+</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div
+class="destination-card"
+style="background-image:url('https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1500')">
+<div class="overlay">
+    <h3>Gunung Gede</h3>
+    <p>Gunung Gede adalah gunung berapi aktif di Jawa Barat  dengan ketinggian 2958 mdpl. Gunung ini terkenal dengan hutan hujan tropis yang lebat, kawah aktif yang mengeluarkan belerang, serta beberapa air terjun di jalur pendakiannya.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="gallery">
+<div class="container">
+<h2 class="section-title">
+Gallery
+</h2>
+<div class="gallery">
+        <img src="Img/merbabu 2.jpg">
+        <img src="Img/bromo 2.jpeg">
+    <img src="Img/gede 2.jpeg">
+</div>
+</div>
+</section>
+<section id="booking">
+<div class="container">
+<div class="booking-box">
+<h2>
+        Book Your Journey
+</h2>
+<form>
+<input required type="text" placeholder="Nama">
+<input required type="email" placeholder="Email">
+<select required>
+    <option>Pilih Gunung</option>
+    <option>Bromo</option>
+    <option>Semeru</option>
+    <option>Merbabu</option>
+    <option>Gede</option>
+</select>
+<input required type="date">
+<button>
+        Reserve
+</button>
+</form>
+</div>
+</div>
+</section>
+<section id="contact">
+<div class="container">
+    <h2 class="section-title">
+        Contact
+</h2>
+<div class="contact-grid">
+<div class="contact-card">
+    <h4>Email</h4>
+    <p>jelajahi@javenture.id</p>
+</div>
+<div class="contact-card">
+    <h4>Instagram</h4>
+    <p>@Javenture.id</p>
+</div>
+<div class="contact-card">
+        <h4>WhatsApp</h4>
+    <p>+62 157 9090 2222 </p>
+</div>
+<div class="contact-card">
+        <h4>Location</h4>
+        <p>Indonesia</p>
+</div>
+</div>
+</div>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
